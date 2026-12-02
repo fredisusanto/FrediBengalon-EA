@@ -31,10 +31,18 @@ trade (ATR×1,5 + buffer), TP = 1,5× risiko (RR 1:1,5), lot otomatis menyesuaik
 
 | File | Keterangan |
 |---|---|
-| `FrediBengalonV1.ex5` | EA terkompilasi — **siap pakai, tidak dapat diedit** |
+| `FrediBengalonV1-Demo.ex5` | **EA versi DEMO** — hanya untuk akun demo MT5, masa pakai 6 bulan sejak dipasang, tidak dapat diedit |
 | `SET/validasi-1bln.set` | Setting teruji (risiko 2% per trade) |
 | `LICENSE` | Ketentuan kepemilikan & lisensi |
 | `docs/` | Rincian laporan pengujian |
+
+## 🧪 VERSI DEMO (file ini)
+
+Versi yang dibagikan gratis di repository ini adalah **versi demo**:
+- ✅ Berjalan penuh di **akun demo** MT5
+- ⏱️ Masa pakai **6 bulan** sejak pertama dipasang
+- ❌ Tidak berjalan di akun real
+- 💼 Versi penuh (akun real, tanpa batas waktu): hubungi pemilik via WhatsApp di atas
 
 ## 🔧 CARA PASANG
 
