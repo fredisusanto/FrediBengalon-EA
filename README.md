@@ -46,7 +46,7 @@ Versi yang dibagikan gratis di repository ini adalah **versi demo**:
 
 ## 🔧 CARA PASANG
 
-1. Salin `FrediBengalonV1.ex5` ke folder `MQL5\Experts\` MT5 Anda
+1. Salin `FrediBengalonV1-Demo.ex5` ke folder `MQL5\Experts\` MT5 Anda
 2. Restart MT5, buka chart XAUUSDc (atau simbol lain) timeframe M15
 3. Pasang EA, aktifkan **Algo Trading**
 4. Muat setting dari `SET/validasi-1bln.set`
