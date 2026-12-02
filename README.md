@@ -42,7 +42,7 @@ Versi yang dibagikan gratis di repository ini adalah **versi demo**:
 - ✅ Berjalan penuh di **akun demo** MT5
 - ⏱️ Masa pakai **6 bulan** sejak pertama dipasang
 - ❌ Tidak berjalan di akun real
-- 💼 Versi penuh (akun real, tanpa batas waktu): hubungi pemilik via WhatsApp di atas
+- 💼 **Versi penuh** (akun real, lisensi per akun): **$50 / 6 bulan** atau **$80 perpetual** — hubungi pemilik via WhatsApp di atas. Lisensi terkunci ke nomor akun pembeli.
 
 ## 🔧 CARA PASANG
 
